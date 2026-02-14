@@ -2,6 +2,13 @@
 __pycache__/
 *.py[codz]
 *$py.class
+__MACOSX/
+
+model/
+
+*.png
+*.csv
+*.zip
 
 # C extensions
 *.so
